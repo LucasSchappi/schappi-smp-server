@@ -1,0 +1,7 @@
+# Only the proxy settings are set here. Paper fills in everything else on first start.
+# The secret is filled in by START SERVER.bat with a password made on your PC.
+proxies:
+  velocity:
+    enabled: true
+    online-mode: true
+    secret: 'made-by-START-SERVER'

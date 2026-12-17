@@ -1,0 +1,92 @@
+# =====================================================
+#                 IDIOCY ANTICHEAT
+#        catches idiots so you don't have to
+# =====================================================
+
+prefix: "&4&lIDIOCY &8» &r"
+
+# Bedrock players (Geyser/Floodgate) move differently and tap to place
+# blocks on mobile, so checking them would only give false alarms.
+exempt-bedrock: true
+# Floodgate puts this in front of Bedrock names (also spotted by their UUID)
+bedrock-name-prefix: "."
+
+# Violation levels (VL) slowly go back down by this much every second
+violation-decay: 0.25
+
+# Show alerts in the server console too
+alerts-in-console: true
+
+# Write every flag to plugins/IdiocyAntiCheat/violations.log
+log-to-file: true
+
+# What happens when someone reaches a check's punish-vl
+punishment:
+  kick: true
+  kick-message: "&4&lIDIOCY ANTICHEAT\n\n&7You were kicked for being an idiot.\n&8(%check%)"
+  # Console commands to run as well, e.g.  - "ban %player% Cheating (%check%)"
+  commands: []
+  # Told to everyone. Set to "" for silence.
+  broadcast: "&4&lIDIOCY &8» &c%player% &7was removed for being an idiot. &8(%check%)"
+
+# Every check has:
+#   enabled   - true/false
+#   mitigate  - undo the cheat: teleport them back, cancel the hit, cancel the block
+#   punish-vl - the violation level that triggers the punishment (0 = never, alerts only)
+checks:
+  fly:          # hovering, flying, jumping too high, walking on water
+    enabled: true
+    mitigate: true
+    punish-vl: 30
+  speed:        # moving faster than Minecraft physics allows
+    enabled: true
+    mitigate: true
+    punish-vl: 40
+  nofall:       # lying about being on the ground to skip fall damage
+    enabled: true
+    mitigate: true   # gives them the fall damage they tried to dodge
+    punish-vl: 20
+  timer:        # speeding up the whole game
+    enabled: true
+    mitigate: true
+    punish-vl: 20
+    max-ahead-ms: 150
+  badpackets:   # things a normal game can never send
+    enabled: true
+    mitigate: true
+    punish-vl: 5
+  reach:        # hitting from too far away (lag is taken into account)
+    enabled: true
+    mitigate: true
+    punish-vl: 15
+    leniency: 0.3    # extra blocks allowed on top of normal reach
+  hitbox:       # hitting things they aren't looking at (kill aura)
+    enabled: true
+    mitigate: true
+    punish-vl: 20
+    max-angle: 60
+  wallhit:      # hitting through walls
+    enabled: true
+    mitigate: true
+    punish-vl: 15
+  autoclicker:  # clicking faster than a human
+    enabled: true
+    mitigate: false
+    punish-vl: 0
+    max-cps: 25
+  scaffold:     # placing blocks they can't see / against air
+    enabled: true
+    mitigate: true
+    punish-vl: 20
+    max-angle: 75
+  fastplace:    # placing blocks too quickly
+    enabled: true
+    mitigate: true
+    punish-vl: 30
+    max-per-second: 20
+  nuker:        # breaking loads of blocks at once / blocks they aren't looking at
+    enabled: true
+    mitigate: true
+    punish-vl: 15
+    max-per-second: 25
+    max-angle: 60

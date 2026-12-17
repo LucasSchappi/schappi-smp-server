@@ -1,0 +1,5 @@
+# keep Windows line endings exactly as they are
+*.bat -text
+*.ps1 -text
+*.jar binary
+*.zip binary

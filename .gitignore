@@ -1,0 +1,21 @@
+# Made on your PC when the server runs. Never uploaded.
+runtime/
+java-download.zip
+server/velocity/forwarding.secret
+server/**/run-*.bat
+server/**/logs/
+server/**/cache/
+server/paper/eula.txt
+server/paper/libraries/
+server/paper/versions/
+server/paper/world*/
+server/paper/usercache.json
+server/paper/banned-*.json
+server/paper/*.yml
+!server/paper/config/
+server/paper/config/*
+!server/paper/config/paper-global.yml
+server/paper/plugins/*/
+server/velocity/plugins/*/
+server/velocity/lang/
+.DS_Store

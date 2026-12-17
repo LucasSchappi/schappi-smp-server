@@ -1,0 +1,5 @@
+name: SchappiWelcome
+version: 1.0.0
+main: schappi.SchappiWelcome
+api-version: '1.21'
+description: Welcomes players privately when they join
