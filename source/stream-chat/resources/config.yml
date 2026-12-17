@@ -1,0 +1,24 @@
+# StreamChat: shows your livestream chat in Minecraft chat.
+# Easiest is to set these with commands in the PAPER window (see the README), but editing works too.
+# After editing this file, type  streamchat reload  in the PAPER window.
+
+youtube:
+  # Your channel (@handle). It finds your stream by itself when you go live.
+  # Or a link to one stream. "" = YouTube off.
+  channel: ""
+  # A free YouTube Data API key from Google Cloud. See the README for how to get one.
+  api-key: ""
+  # How often to fetch new YouTube messages, in seconds. YouTube gives 10,000 free points a day
+  # and each fetch costs 5, so every 8 seconds is about 4 hours of streaming a day.
+  # Nothing is fetched while nobody is on the server.
+  poll-seconds: 8
+
+twitch:
+  # Your Twitch channel name. "" = Twitch off. No key needed.
+  channel: ""
+
+# The most stream-chat messages shown per second. When chat goes wild, extra ones are skipped.
+max-messages-per-second: 4
+
+# Also print stream chat in the PAPER window.
+show-in-console: true

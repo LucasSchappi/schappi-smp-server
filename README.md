@@ -63,6 +63,7 @@ Don't copy the Mac's `whitelist.json`. This one already has everyone.
 - **Velocity** is the front door. **Geyser** and **Floodgate** let Bedrock players in.
 - **Grim** is the anticheat (see below).
 - **Schappi Welcome** says "Welcome to schappi smp" when people join.
+- **StreamChat** shows your YouTube and Twitch livestream chat in Minecraft chat (see below).
 
 ## Anticheat (Grim)
 
@@ -77,9 +78,52 @@ Don't copy the Mac's `whitelist.json`. This one already has everyone.
 
 Settings are in `server/paper/plugins/GrimAC/` after the first start. To kick cheaters, edit `punishments.yml` there.
 
+## Stream chat in Minecraft
+
+While you livestream, your stream chat shows up in Minecraft chat for everyone, like `[YT] Steve: hello` or `[Twitch] Steve: hello`. Super chats, new members and subs show up too.
+
+Anyone who doesn't want to see it can type `/streamchat off`, and `/streamchat on` brings it back.
+
+Set it up by typing these in the **PAPER** window (no `/` there). You only do this once, because it remembers.
+
+### Twitch (easiest, nothing to sign up for)
+
+```
+streamchat twitch YourTwitchName
+```
+
+### YouTube
+
+YouTube needs a free **API key**. It's a password-like code that lets the server read your chat. Get one like this:
+
+1. Go to [console.cloud.google.com](https://console.cloud.google.com) and sign in with your Google account.
+2. At the top, click **Select a project**, then **New project**. Name it anything, like `stream chat`, and click **Create**.
+3. In the search bar at the top, type **YouTube Data API v3**, open it and click **Enable**.
+4. Click **Credentials** on the left, then **+ Create credentials**, then **API key**. Copy the key.
+5. Recommended: click the key, choose **Restrict key** under *API restrictions*, tick **YouTube Data API v3**, and **Save**.
+
+Then type these in the PAPER window, with your own key and @handle:
+
+```
+streamchat youtube-key PASTE-YOUR-KEY-HERE
+streamchat youtube @YourYouTubeHandle
+```
+
+It finds your stream by itself within about 2 minutes of you going live. If it ever doesn't, give it the stream link instead: `streamchat youtube https://youtube.com/live/...`
+
+Keep the key to yourself. It's saved on this PC only, in `server/paper/plugins/StreamChat/config.yml`, and never uploaded.
+
+YouTube's free daily limit covers about **4 hours** of streaming a day. Twitch has no limit. Nothing is used while nobody is on the server.
+
+### Checking it
+
+- `streamchat status` says whether it's connected, waiting for you to go live, or what's wrong.
+- `streamchat test hello` shows some pretend stream chat.
+- `streamchat youtube off` or `streamchat twitch off` turns one off.
+
 ## Folders
 
 - `server/paper`: the world and Paper's plugins
 - `server/velocity`: the proxy, Geyser and Floodgate
-- `source`: source code for Schappi Welcome
+- `source`: source code for Schappi Welcome and StreamChat
 - `scripts`: what the two `.bat` files run
