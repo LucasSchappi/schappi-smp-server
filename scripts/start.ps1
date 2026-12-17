@@ -69,7 +69,7 @@ try {
     if ($Root -match '\\AppData\\Local\\Temp\\') {
         Quit 'You opened this from inside the ZIP. Right-click the ZIP > Extract All, then run START SERVER.bat from the new folder.'
     }
-    if (-not (Test-Path (Join-Path $PaperDir 'paper-26.4-64.jar')) -or -not (Test-Path (Join-Path $VeloDir 'velocity.jar'))) {
+    if (-not (Test-Path (Join-Path $PaperDir 'paper-26.4-71.jar')) -or -not (Test-Path (Join-Path $VeloDir 'velocity.jar'))) {
         Quit 'Some files are missing. Download the ZIP again and extract all of it.'
     }
     $busy = $null
@@ -137,7 +137,7 @@ try {
 
     # --- 5. the world
     $start = Get-Date
-    Write-Bat (Join-Path $PaperDir 'run-paper.bat') 'PAPER - the world' "-Xms1G -Xmx$($mem)G -jar paper-26.4-64.jar --nogui" 'To shut the server down: type  stop  here and press Enter.'
+    Write-Bat (Join-Path $PaperDir 'run-paper.bat') 'PAPER - the world' "-Xms1G -Xmx$($mem)G -jar paper-26.4-71.jar --nogui" 'To shut the server down: type  stop  here and press Enter.'
     Start-Process -FilePath (Join-Path $PaperDir 'run-paper.bat') -WorkingDirectory $PaperDir
     Say 'Starting the world in the PAPER window...' 'Yellow'
     Say '(The very first start downloads Minecraft and makes the world, so it takes a few minutes.)' 'DarkGray'

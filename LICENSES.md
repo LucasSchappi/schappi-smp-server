@@ -4,7 +4,7 @@ These programs are included unchanged, under their own licences. Their source co
 
 | Program | Licence | Source |
 |---|---|---|
-| Paper 26.4 (build 64) | GPL-3.0 | https://github.com/PaperMC/Paper |
+| Paper 26.4 (build 71) | GPL-3.0 | https://github.com/PaperMC/Paper |
 | Velocity 4.3.2-SNAPSHOT | GPL-3.0 | https://github.com/PaperMC/Velocity |
 | Geyser (Velocity) | MIT | https://github.com/GeyserMC/Geyser |
 | Floodgate (Velocity) | MIT | https://github.com/GeyserMC/Floodgate |
