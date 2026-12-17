@@ -10,6 +10,7 @@ These programs are included unchanged, under their own licences. Their source co
 | Floodgate (Velocity) | MIT | https://github.com/GeyserMC/Floodgate |
 | ViaVersion 5.13.0 | GPL-3.0 | https://github.com/ViaVersion/ViaVersion |
 | ViaBackwards 5.13.0 | GPL-3.0 | https://github.com/ViaVersion/ViaBackwards |
+| GrimAC 2.3.75-9185ebb | GPL-3.0 | https://github.com/GrimAnticheat/Grim |
 
 Downloaded on first start rather than included:
 

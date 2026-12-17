@@ -37,7 +37,12 @@ If you forwarded them to the Mac before, change them to this PC, and turn the Ma
 
 ## Whitelist
 
-Only whitelisted people can join, so bots stay out. **SchappiPlays** (Java) and **.SchappiPlays** (Bedrock) are already on it and are ops.
+Only whitelisted people can join, so bots stay out. Already on it:
+
+- **Java:** SchappiPlays, Bboxx, BlueFlameLava, MrWetPoo, poptartmools, AzureFlowerSlay, BjamBjamBjam, Pyromaniac_pyro
+- **Bedrock:** .SchappiPlays, .BlueFlameLava29
+
+SchappiPlays and .SchappiPlays are ops.
 
 To add a friend (Java **or** Bedrock):
 
@@ -49,34 +54,32 @@ To add a friend (Java **or** Bedrock):
 
 1. Stop the server on the Mac.
 2. Copy `world`, `world_nether` and `world_the_end` from the Mac's `crossplay-26.4/paper/` folder into this folder's `server/paper/` folder. Do this while the PC server is off.
-3. Want the same whitelist and ops too? Copy `whitelist.json` and `ops.json` the same way.
+
+Don't copy the Mac's `whitelist.json`. This one already has everyone.
 
 ## What's inside
 
 - **Paper 26.4** runs the world. **ViaVersion** and **ViaBackwards** let older Java versions join too.
 - **Velocity** is the front door. **Geyser** and **Floodgate** let Bedrock players in.
-- **Idiocy AntiCheat** is our own anticheat (see below).
+- **Grim** is the anticheat (see below).
 - **Schappi Welcome** says "Welcome to schappi smp" when people join.
 
-## Idiocy AntiCheat
+## Anticheat (Grim)
 
-It catches Fly, Speed, NoFall, Timer, Reach, KillAura (hitting things you aren't looking at, or through walls), AutoClicker, Scaffold, FastPlace, Nuker and BadPackets. Cheats are undone (teleported back, hit cancelled, block cancelled), and people who keep cheating get kicked. Bedrock players are skipped because their movement works differently.
-
-Ops see alerts in chat. Commands:
+[Grim](https://grim.ac) checks how every player moves, hits and builds. It pulls cheaters back and cancels their hits by itself, and tells ops in chat. By default it doesn't kick anyone. Bedrock players are skipped because their movement works differently.
 
 | Command | What it does |
 |---|---|
-| `/idiocy alerts` | turn alerts on/off for you |
-| `/idiocy info <player>` | their violation levels |
-| `/idiocy reset <player>` | clear their violations |
-| `/idiocy exempt <player>` | stop checking them until they rejoin |
-| `/idiocy reload` | reload the config |
+| `/grim alerts` | turn alerts on/off for you |
+| `/grim history <player>` | what they've been caught doing |
+| `/grim spectate <player>` | watch them invisibly |
+| `/grim reload` | reload the settings |
 
-Settings (kick or ban, how strict each check is) are in `server/paper/plugins/IdiocyAntiCheat/config.yml` after the first start. Every flag is also written to `violations.log` in that folder.
+Settings are in `server/paper/plugins/GrimAC/` after the first start. To kick cheaters, edit `punishments.yml` there.
 
 ## Folders
 
 - `server/paper`: the world and Paper's plugins
 - `server/velocity`: the proxy, Geyser and Floodgate
-- `source`: source code for Idiocy AntiCheat and Schappi Welcome
+- `source`: source code for Schappi Welcome
 - `scripts`: what the two `.bat` files run
