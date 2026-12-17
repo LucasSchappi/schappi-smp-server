@@ -57,7 +57,6 @@ To add a friend (Java **or** Bedrock):
 - **Velocity** is the front door. **Geyser** and **Floodgate** let Bedrock players in.
 - **Idiocy AntiCheat** is our own anticheat (see below).
 - **Schappi Welcome** says "Welcome to schappi smp" when people join.
-- **UNHOLY PACK** is offered to Java players when they join, and they can say no. It has grass stairs, PhoenixSC-style wool stairs, the old bats and the Aussie flag soulshale.
 
 ## Idiocy AntiCheat
 
@@ -79,6 +78,5 @@ Settings (kick or ban, how strict each check is) are in `server/paper/plugins/Id
 
 - `server/paper`: the world and Paper's plugins
 - `server/velocity`: the proxy, Geyser and Floodgate
-- `unholy-pack`: the resource pack
 - `source`: source code for Idiocy AntiCheat and Schappi Welcome
 - `scripts`: what the two `.bat` files run

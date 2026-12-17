@@ -16,4 +16,4 @@ Downloaded on first start rather than included:
 - **Java**: Eclipse Temurin from https://adoptium.net
 - **The Minecraft server**: from Mojang, by Paper. Running it means agreeing to the [Minecraft EULA](https://aka.ms/MinecraftEULA).
 
-The UNHOLY PACK edits Minecraft's own textures. Minecraft is made by Mojang, and this project isn't affiliated with Mojang or Microsoft.
+Minecraft is made by Mojang, and this project isn't affiliated with Mojang or Microsoft.
