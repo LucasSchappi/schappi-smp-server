@@ -15,6 +15,7 @@ server/paper/*.yml
 !server/paper/config/
 server/paper/config/*
 !server/paper/config/paper-global.yml
+!server/paper/config/paper-world-defaults.yml
 server/paper/plugins/*/
 server/velocity/plugins/*/
 server/velocity/lang/

@@ -53,7 +53,7 @@ To add a friend (Java **or** Bedrock):
 ## Bringing your world over from the Mac
 
 1. Stop the server on the Mac.
-2. Copy `world`, `world_nether` and `world_the_end` from the Mac's `crossplay-26.4/paper/` folder into this folder's `server/paper/` folder. Do this while the PC server is off.
+2. Copy the `world` folder from the Mac's `crossplay-26.4/paper/` folder into this folder's `server/paper/` folder. On 26.4 the Nether and End are inside `world`. If the Mac also has `world_nether` or `world_the_end`, copy those too. Do this while the PC server is off.
 
 Don't copy the Mac's `whitelist.json`. This one already has everyone.
 
@@ -62,6 +62,7 @@ Don't copy the Mac's `whitelist.json`. This one already has everyone.
 - **Paper 26.4** runs the world. **ViaVersion** and **ViaBackwards** let older Java versions join too.
 - **Velocity** is the front door. **Geyser** and **Floodgate** let Bedrock players in.
 - **Grim** is the anticheat (see below).
+- **Anti-xray** (built into Paper) hides ores from x-ray cheaters (see below).
 - **Schappi Welcome** says "Welcome to schappi smp" when people join.
 - **StreamChat** shows your YouTube and Twitch livestream chat in Minecraft chat (see below).
 
@@ -77,6 +78,16 @@ Don't copy the Mac's `whitelist.json`. This one already has everyone.
 | `/grim reload` | reload the settings |
 
 Settings are in `server/paper/plugins/GrimAC/` after the first start. To kick cheaters, edit `punishments.yml` there.
+
+## Anti-xray
+
+Paper's built-in anti-xray is on. Underground, anyone using x-ray (a hacked client or an x-ray texture pack) sees solid walls of fake ore instead of the real ores and caves. Normal players see no difference. When you mine, the blocks right around you always show what's really there.
+
+- It works in the **Overworld below y=128** (every ore except ones high up in mountains) and in the **whole Nether** (ancient debris, gold and quartz).
+- Ores already out in the open, like on a cave wall, can still be seen. Anyone walking past could see those anyway.
+- It makes the world about 10% bigger to download in the Overworld and about 60% bigger in the Nether.
+
+Settings are in `server/paper/config/paper-world-defaults.yml`. Restart the server after changing them. To turn it off, change `enabled: true` to `enabled: false`.
 
 ## Stream chat in Minecraft
 

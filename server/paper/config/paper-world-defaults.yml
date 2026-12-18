@@ -1,0 +1,57 @@
+# Only the anti-xray settings are set here. Paper fills in everything else on first start.
+#
+# Anti-xray: underground, people using x-ray see walls of fake ore instead of the real ores and caves.
+# Normal players see no difference. These settings cover both the Overworld and the Nether.
+# Restart the server after changing anything here.
+_version: 33
+
+anticheat:
+  anti-xray:
+    enabled: true
+    engine-mode: 3
+    hidden-blocks:
+      - copper_ore
+      - deepslate_copper_ore
+      - raw_copper_block
+      - diamond_ore
+      - deepslate_diamond_ore
+      - gold_ore
+      - deepslate_gold_ore
+      - iron_ore
+      - deepslate_iron_ore
+      - raw_iron_block
+      - lapis_ore
+      - deepslate_lapis_ore
+      - redstone_ore
+      - deepslate_redstone_ore
+      - ancient_debris
+      - nether_gold_ore
+      - nether_quartz_ore
+    lava-obscures: false
+    max-block-height: 128
+    replacement-blocks:
+      - chest
+      - amethyst_block
+      - andesite
+      - budding_amethyst
+      - calcite
+      - coal_ore
+      - deepslate_coal_ore
+      - deepslate
+      - diorite
+      - dirt
+      - emerald_ore
+      - deepslate_emerald_ore
+      - granite
+      - gravel
+      - oak_planks
+      - smooth_basalt
+      - stone
+      - tuff
+      - basalt
+      - blackstone
+      - netherrack
+      - soul_sand
+      - soul_soil
+    update-radius: 2
+    use-permission: false
