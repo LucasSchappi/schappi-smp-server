@@ -39,7 +39,7 @@ If you forwarded them to the Mac before, change them to this PC, and turn the Ma
 
 Only whitelisted people can join, so bots stay out. Already on it:
 
-- **Java:** SchappiPlays, Bboxx, BlueFlameLava, MrWetPoo, poptartmools, AzureFlowerSlay, BjamBjamBjam, Pyromaniac_pyro
+- **Java:** SchappiPlays, Bboxx, BlueFlameLava, MrWetPoo, poptartmools, AzureFlowerSlay, BjamBjamBjam, Pyromaniac_pyro, MrPankakeMC
 - **Bedrock:** .SchappiPlays, .BlueFlameLava29
 
 SchappiPlays and .SchappiPlays are ops.
