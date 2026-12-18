@@ -1,4 +1,4 @@
 @echo off
-title SCHAPPI SMP
+title IDIOCY SMP
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\start.ps1"
 if errorlevel 1 pause

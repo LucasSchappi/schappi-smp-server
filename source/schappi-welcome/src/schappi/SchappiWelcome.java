@@ -7,7 +7,7 @@ import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class SchappiWelcome extends JavaPlugin implements Listener {
-    private static final String MESSAGE = "Welcome to schappi smp";
+    private static final String MESSAGE = "Welcome to Idiocy SMP";
     private static final String SKIPPED_PLAYER = "AzureFlowerSlay";
 
     @Override

@@ -1,4 +1,4 @@
-# SCHAPPI SMP launcher for Windows. Double-click "START SERVER.bat" to run this.
+# IDIOCY SMP launcher for Windows. Double-click "START SERVER.bat" to run this.
 # It gets Java if needed, asks about the Minecraft EULA once, then opens the
 # PAPER window (the world) and the VELOCITY window (the front door).
 
@@ -60,7 +60,7 @@ function Wait-ForLog([string]$Log, [datetime]$Since, [string]$Pattern, [int]$Sec
 Clear-Host
 Say ''
 Say '  ====================================================' 'DarkRed'
-Say '     SCHAPPI SMP   -   Minecraft 26.4   Java + Bedrock' 'Red'
+Say '     IDIOCY SMP   -   Minecraft 26.4.1   Java + Bedrock' 'Red'
 Say '  ====================================================' 'DarkRed'
 Say ''
 
@@ -177,7 +177,7 @@ try {
     Say "                       (Bedrock: same address, port 19132)" 'Gray'
     Say ''
     Say '  "Anywhere else" only works once your router forwards these ports' 'DarkGray'
-    Say "  to this PC ($lan):   25565 TCP (Java)   and   19132 UDP (Bedrock)" 'DarkGray'
+    Say "  to this PC ($lan):   25565 TCP (Java)   and   19132 TCP+UDP (Bedrock)" 'DarkGray'
     Say ''
     Say '  To stop: type  stop  in the PAPER window, then  end  in the VELOCITY window.' 'Yellow'
     Say '  You can close this window. The server keeps running.' 'Yellow'

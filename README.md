@@ -1,4 +1,4 @@
-# SCHAPPI SMP server
+# Idiocy SMP server
 
 Minecraft **26.4.1** server for a Windows PC. **Java and Bedrock** players (phones too) can join the same world.
 
@@ -31,7 +31,7 @@ Bedrock uses the same address with port **19132**.
 **For friends outside your Wi-Fi**, your router has to send these ports to this PC (the launcher shows its address):
 
 - **25565 TCP** (Java)
-- **19132 UDP** (Bedrock)
+- **19132 TCP and UDP** (Bedrock needs both)
 
 If you forwarded them to the Mac before, change them to this PC, and turn the Mac server off.
 
@@ -63,7 +63,7 @@ Don't copy the Mac's `whitelist.json`. This one already has everyone.
 - **Velocity** is the front door. **Geyser** and **Floodgate** let Bedrock players in.
 - **Grim** is the anticheat (see below).
 - **Anti-xray** (built into Paper) hides ores from x-ray cheaters (see below).
-- **Schappi Welcome** says "Welcome to schappi smp" when people join.
+- **Schappi Welcome** says "Welcome to Idiocy SMP" when people join.
 
 ## Anticheat (Grim)
 
